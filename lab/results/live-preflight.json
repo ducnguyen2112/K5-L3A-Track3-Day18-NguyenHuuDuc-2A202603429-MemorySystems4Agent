@@ -1,0 +1,8 @@
+{
+  "env_file_exists": true,
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "credentials_or_endpoint_present": false,
+  "live_enabled": false,
+  "real_provider_call": false
+}

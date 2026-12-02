@@ -1,0 +1,5 @@
+{
+  "live_verified": false,
+  "status": "configuration_required",
+  "message": "Set LLM_PROVIDER, LLM_MODEL, provider credentials/endpoint and LAB_FORCE_OFFLINE=0 in .env."
+}

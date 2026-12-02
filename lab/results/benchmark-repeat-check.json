@@ -1,0 +1,10 @@
+{
+  "identical": true,
+  "first_file": "benchmark.txt",
+  "repeat_file": "benchmark-repeat.txt",
+  "sha256_first": "f7c564b310a9670cc636f855b7bee047bd101c332e980833a7b8511402a9b4ac",
+  "sha256_repeat": "f7c564b310a9670cc636f855b7bee047bd101c332e980833a7b8511402a9b4ac",
+  "sha256_git_lf_first": "f78a09f7379d765667db49edb3bf603040b2e646723f57cad8d49913162e291b",
+  "sha256_git_lf_repeat": "f78a09f7379d765667db49edb3bf603040b2e646723f57cad8d49913162e291b",
+  "hash_scope": "sha256_first/repeat: original captured bytes; sha256_git_lf_*: repository LF-normalized bytes"
+}

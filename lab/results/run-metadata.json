@@ -1,0 +1,193 @@
+{
+  "client_date": "2026-12-02",
+  "timezone": "Asia/Saigon",
+  "python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "executable": "D:\\AI_THUC-CHIEN\\K5-L3A-Track3-Day18-NguyenHuuDuc-2A202603429-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+  "dependencies": {
+    "pytest": "8.4.2",
+    "python-dotenv": "1.0.1",
+    "tabulate": "0.9.0"
+  },
+  "base_commit": "fab9df1fdb1654067011e421e7fe56078792d5dc",
+  "git_state": "Implementation and tests committed; report and evidence recorded in the following documentation commit.",
+  "scope": "Core plus confidence/decay bonus; real live evidence is recorded separately.",
+  "commands": [
+    {
+      "log": "frozen.txt",
+      "command": [
+        "D:\\AI_THUC-CHIEN\\K5-L3A-Track3-Day18-NguyenHuuDuc-2A202603429-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/check_frozen.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-smoke.txt",
+      "command": [
+        "D:\\AI_THUC-CHIEN\\K5-L3A-Track3-Day18-NguyenHuuDuc-2A202603429-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "--smoke",
+        "-q",
+        "--basetemp=.venv/pytest-bonus-smoke-evidence"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-core.txt",
+      "command": [
+        "D:\\AI_THUC-CHIEN\\K5-L3A-Track3-Day18-NguyenHuuDuc-2A202603429-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "lab/tests/autograder",
+        "-q",
+        "--basetemp=.venv/pytest-bonus-core-evidence"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-student.txt",
+      "command": [
+        "D:\\AI_THUC-CHIEN\\K5-L3A-Track3-Day18-NguyenHuuDuc-2A202603429-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "lab/tests/student",
+        "-q",
+        "--basetemp=.venv/pytest-bonus-student-evidence"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-bonus.txt",
+      "command": [
+        "D:\\AI_THUC-CHIEN\\K5-L3A-Track3-Day18-NguyenHuuDuc-2A202603429-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "lab/tests/student/test_bonus.py",
+        "-q",
+        "--basetemp=.venv/pytest-bonus-evidence"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-all.txt",
+      "command": [
+        "D:\\AI_THUC-CHIEN\\K5-L3A-Track3-Day18-NguyenHuuDuc-2A202603429-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "-q",
+        "--basetemp=.venv/pytest-bonus-all-evidence"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "benchmark.txt",
+      "command": [
+        "D:\\AI_THUC-CHIEN\\K5-L3A-Track3-Day18-NguyenHuuDuc-2A202603429-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/src/benchmark.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "benchmark-repeat.txt",
+      "command": [
+        "D:\\AI_THUC-CHIEN\\K5-L3A-Track3-Day18-NguyenHuuDuc-2A202603429-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/src/benchmark.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "bonus-memory.txt",
+      "command": [
+        "D:\\AI_THUC-CHIEN\\K5-L3A-Track3-Day18-NguyenHuuDuc-2A202603429-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/src/benchmark.py",
+        "--bonus",
+        "--output",
+        "lab/results/bonus-memory.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "bonus-memory-repeat.txt",
+      "command": [
+        "D:\\AI_THUC-CHIEN\\K5-L3A-Track3-Day18-NguyenHuuDuc-2A202603429-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/src/benchmark.py",
+        "--bonus",
+        "--output",
+        "lab/results/bonus-memory-repeat.json"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "source_sha256": {
+    "lab/src/agent_advanced.py": "33e09f48812c908eb646ee4ce955e1543be79e26191eb8eed95d477b711a98cd",
+    "lab/src/agent_baseline.py": "02d34dcb5c948a627888e58a77b2674b84e38b4266d574c59723632f52868019",
+    "lab/src/benchmark.py": "65aeb74b9e640dbe767866602978da28c3a5717ff07337938cf4c9981b9e1dac",
+    "lab/src/config.py": "fb279f39901b87952129fd52967108e6435161b894a0cbd51845d5f931eaf37e",
+    "lab/src/memory_store.py": "2ebba5f43e20615a827e4a683e856790fcb98c8284a11d8f9440b0b7c9996936",
+    "lab/src/model_provider.py": "859fa01d5df68659f688017a5fa6e3db0b0911160ce454d331c17ebf72531222",
+    "lab/src/vi_text.py": "93ec8096ea38fab66ad6392f8357a8baee516194899b78e2ef31991d21e59c9d",
+    "lab/tests/student/test_agents.py": "96de30fe844bc861ecd549a9a5634903a958de32b667d6cfc07d681859848440",
+    "lab/tests/student/test_bonus.py": "939397f0ba6ccb049d8856fce43f7685496a2f3441876a8d7647fa62169ce825"
+  },
+  "bonus_status": {
+    "confidence": "verified_offline",
+    "decay": "verified_offline",
+    "live": "implementation_verified_with_mock_provider; real-provider comparison pending configuration"
+  },
+  "artifact_sha256": {
+    "report/individual/2A202603429_NguyenHuuDuc.md": "03a7ce52eb373f1c1e54980ae74ac2870f4f8a5edad2d6787b89de532356626e",
+    "lab/results/ai-assistance.md": "f2affd65282976fdb402288925909bafd4ce913f315af83dbd6b9f4a75f5808b",
+    "lab/results/benchmark-repeat-check.json": "e4cfff89f20f8f192e9daa71bda4ebbe85e6c318f1e6a8af3ad26db752cc929d",
+    "lab/results/benchmark-repeat.txt": "f78a09f7379d765667db49edb3bf603040b2e646723f57cad8d49913162e291b",
+    "lab/results/benchmark.txt": "f78a09f7379d765667db49edb3bf603040b2e646723f57cad8d49913162e291b",
+    "lab/results/bonus-live.json": "a714817b8741ec7d1b5d75ec12b472968212d67de92891f29f3c9b76f78bcf1a",
+    "lab/results/bonus-live.txt": "a714817b8741ec7d1b5d75ec12b472968212d67de92891f29f3c9b76f78bcf1a",
+    "lab/results/bonus-memory-repeat.json": "3d3fa94b8bf6aeb98372905cac19607650dc1e9fa6b989ff14a8c249278e3f9c",
+    "lab/results/bonus-memory-repeat.txt": "3d3fa94b8bf6aeb98372905cac19607650dc1e9fa6b989ff14a8c249278e3f9c",
+    "lab/results/bonus-memory.json": "3d3fa94b8bf6aeb98372905cac19607650dc1e9fa6b989ff14a8c249278e3f9c",
+    "lab/results/bonus-memory.txt": "3d3fa94b8bf6aeb98372905cac19607650dc1e9fa6b989ff14a8c249278e3f9c",
+    "lab/results/bonus-repeat-check.json": "207750fa2bef6b98dd2f823235fc4a01fbb511085503d438a5e25067763bc354",
+    "lab/results/BONUS_GUIDE.md": "71fc9989d1c2023a24905113a95610c5340f85529dbcc8f2954d76ad4f0dd3c8",
+    "lab/results/frozen.txt": "d413890c2805cf8bb179682e9d6a767cfeeb078014a35dcddbd6c80fa5ad148a",
+    "lab/results/live-pip-check.txt": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+    "lab/results/live-preflight.json": "11cee73b9a4af11b85fef43961534f5922686a4c1ab655cc7f23c30d9dfdaae4",
+    "lab/results/live-run-metadata.json": "3f01417a44fe07c023e6a03bb480d1f6f4d52ed9a3541f47968447055ac804bc",
+    "lab/results/live-sdk-smoke.json": "9342a43c9f9d3555f1924a8b0ee26d508f8512609c977dac48c76740bc5345dc",
+    "lab/results/pytest-all.txt": "99c9e5ea76b22f2dc316c114c12a2e501407a7fd5626bc5d6dd5a9a9030b8a96",
+    "lab/results/pytest-bonus.txt": "dbf0e3352e37926e4e492d68dc0a10c10ecb6b649391e49ec872145773e9a5bc",
+    "lab/results/pytest-core.txt": "165a8f1e771b640b0bba37d09ca7dcfc8f2bec01308409081faab5bf5e9ae2b4",
+    "lab/results/pytest-smoke.txt": "258484f52c85f0b5a1c36a44c7e4d9e0c4a827417693452c2cfd8316e28c11f2",
+    "lab/results/pytest-student.txt": "99300d097125894ff5491120de85705617c66f853121346bb037d3de34d5ba1b",
+    "lab/results/README.md": "d19651d6432974c99ffb7767e42cbbc4ce11b3ae8652882d60e4ed3bfddda113"
+  },
+  "live_environment": {
+    "executable": "D:\\AI_THUC-CHIEN\\K5-L3A-Track3-Day18-NguyenHuuDuc-2A202603429-MemorySystems4Agent\\.venv\\live\\Scripts\\python.exe",
+    "dependencies": {
+      "langchain": "1.5.2",
+      "langchain-core": "1.8.5",
+      "langgraph": "1.2.25",
+      "langchain-openai": "1.8.5",
+      "langchain-google-genai": "4.5.4",
+      "langchain-anthropic": "1.7.13",
+      "langchain-ollama": "1.2.0",
+      "langchain-openrouter": "0.3.0",
+      "openai": "3.62.2"
+    },
+    "sdk_construction_passed": true,
+    "provider_comparison_verified": false,
+    "status": "configuration_required"
+  },
+  "code_commit": "948bf24cbbc713240c14bdaa9dbae99bf2595919",
+  "source_matches_code_commit": true,
+  "artifact_capture_sha256": {
+    "lab/results/benchmark-repeat.txt": "f7c564b310a9670cc636f855b7bee047bd101c332e980833a7b8511402a9b4ac",
+    "lab/results/benchmark.txt": "f7c564b310a9670cc636f855b7bee047bd101c332e980833a7b8511402a9b4ac",
+    "lab/results/bonus-live.txt": "9a46369afddbfb775291dcfdbeea2438f25f228eb5971698a7f986a0cb46a281",
+    "lab/results/bonus-memory-repeat.txt": "d9ec028ec72322688971382287f20bbefe915bdb44c63ae4db5f0879f5f699cb",
+    "lab/results/bonus-memory.txt": "d9ec028ec72322688971382287f20bbefe915bdb44c63ae4db5f0879f5f699cb",
+    "lab/results/frozen.txt": "a120da0a89c5788e110d624a62ae248facde447dfc59e9f385046b5c029512a7",
+    "lab/results/live-pip-check.txt": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf",
+    "lab/results/pytest-all.txt": "7b6f452158d4389d94eb6388b58d55e79106bcd6b7680ac901f902cb7ee10a4a",
+    "lab/results/pytest-bonus.txt": "526892af8b1d3323aa6d1cd07442e0fbed2053c2bb74b8ae5bad79879f233321",
+    "lab/results/pytest-core.txt": "28471e03ce736f55661cafceab15594e70745242c8d4a7acc4b584cca99db55c",
+    "lab/results/pytest-smoke.txt": "efd61b51f7236b04c5fb73394ced4bcb8860ff99b00e6eb76224e42f992723ac",
+    "lab/results/pytest-student.txt": "87e11c2aacadde24f062202eb649bf078386bde8074a6648177ccbdf8c1a9a0d"
+  },
+  "artifact_hash_scope": "artifact_sha256 hashes the Git index LF-normalized content; artifact_capture_sha256 hashes original captured Windows log bytes."
+}

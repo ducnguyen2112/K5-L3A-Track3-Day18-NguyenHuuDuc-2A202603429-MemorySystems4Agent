@@ -1,0 +1,14 @@
+{
+  "command": [
+    "D:\\AI_THUC-CHIEN\\K5-L3A-Track3-Day18-NguyenHuuDuc-2A202603429-MemorySystems4Agent\\.venv\\live\\Scripts\\python.exe",
+    "lab/src/benchmark.py",
+    "--live-demo",
+    "--output",
+    "lab/results/bonus-live.json"
+  ],
+  "exit_code": 2,
+  "live_verified": false,
+  "status": "configuration_required",
+  "client_date": "2026-12-02",
+  "timezone": "Asia/Saigon"
+}

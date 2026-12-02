@@ -1,0 +1,19 @@
+{
+  "real_provider_call": false,
+  "model_access_verified": false,
+  "network_blocked": true,
+  "sdk_construction_passed": true,
+  "model_class": "ChatOpenAI",
+  "dependencies": {
+    "langchain": "1.5.2",
+    "langchain-core": "1.8.5",
+    "langgraph": "1.2.25",
+    "langchain-openai": "1.8.5",
+    "langchain-google-genai": "4.5.4",
+    "langchain-anthropic": "1.7.13",
+    "langchain-ollama": "1.2.0",
+    "langchain-openrouter": "0.3.0",
+    "openai": "3.62.2"
+  },
+  "pip_check_exit_code": 0
+}

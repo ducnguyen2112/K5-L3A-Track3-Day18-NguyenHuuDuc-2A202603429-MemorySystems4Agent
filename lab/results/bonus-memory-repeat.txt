@@ -1,0 +1,75 @@
+{
+  "confidence": {
+    "low_threshold": {
+      "threshold": 0.3,
+      "decision": [
+        {
+          "field": "location",
+          "value": "Sa Đéc",
+          "confidence": 0.4,
+          "accepted": true
+        }
+      ],
+      "profile": {
+        "location": "Sa Đéc"
+      },
+      "recall_response": "Nơi ở hiện tại: Sa Đéc."
+    },
+    "high_threshold": {
+      "threshold": 0.7,
+      "decision": [
+        {
+          "field": "location",
+          "value": "Sa Đéc",
+          "confidence": 0.4,
+          "accepted": false
+        }
+      ],
+      "profile": {
+        "location": "Pleiku"
+      },
+      "recall_response": "Nơi ở hiện tại: Pleiku."
+    },
+    "clear_correction": {
+      "decision": [
+        {
+          "field": "location",
+          "value": "Sa Đéc",
+          "confidence": 0.99,
+          "accepted": true
+        }
+      ],
+      "profile": {
+        "location": "Sa Đéc"
+      }
+    }
+  },
+  "decay": {
+    "half_life_days": 7.0,
+    "minimum_strength": 0.3,
+    "protected_fields": [
+      "name"
+    ],
+    "snapshots": [
+      {
+        "day": 0,
+        "strength": 0.95,
+        "response": "Tên: Ngọc Mai; Đồ uống yêu thích: trà sen."
+      },
+      {
+        "day": 7,
+        "strength": 0.475,
+        "response": "Tên: Ngọc Mai; Đồ uống yêu thích: trà sen."
+      },
+      {
+        "day": 14,
+        "strength": 0.2375,
+        "response": "Tên: Ngọc Mai; Chưa có thông tin về đồ uống yêu thích."
+      }
+    ],
+    "after_confirmation": "Đồ uống yêu thích: trà sen.",
+    "profile_bytes": 62,
+    "metadata_bytes": 306,
+    "stored_fact_retained": true
+  }
+}

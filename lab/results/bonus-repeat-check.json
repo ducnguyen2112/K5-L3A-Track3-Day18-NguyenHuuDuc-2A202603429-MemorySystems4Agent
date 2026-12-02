@@ -1,0 +1,10 @@
+{
+  "identical": true,
+  "first_file": "bonus-memory.json",
+  "repeat_file": "bonus-memory-repeat.json",
+  "sha256_first": "3d3fa94b8bf6aeb98372905cac19607650dc1e9fa6b989ff14a8c249278e3f9c",
+  "sha256_repeat": "3d3fa94b8bf6aeb98372905cac19607650dc1e9fa6b989ff14a8c249278e3f9c",
+  "sha256_git_lf_first": "3d3fa94b8bf6aeb98372905cac19607650dc1e9fa6b989ff14a8c249278e3f9c",
+  "sha256_git_lf_repeat": "3d3fa94b8bf6aeb98372905cac19607650dc1e9fa6b989ff14a8c249278e3f9c",
+  "hash_scope": "sha256_first/repeat: original captured bytes; sha256_git_lf_*: repository LF-normalized bytes"
+}
